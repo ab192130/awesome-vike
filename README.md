@@ -35,6 +35,7 @@ Pull requests welcome! 🙌
 ## Plugins & Integrations
 
 * *\[Integrations for databases, CMS, etc.]*
+* [vike-react-plandalf](https://github.com/plandalf/vike-react-plandalf) – React components for a Buy button, a checkout in the page and a deadline timer.
 
 ---
 
